@@ -1,0 +1,11 @@
+SOC Operations Notes
+
+Topics Covered:
+- Alert Priority Levels
+- Incident Classification
+- Incident Response
+- Alert Management
+- Evidence Preservation
+- Threat Hunting
+- MITRE ATT&CK
+- SIEM Monitoring
